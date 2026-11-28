@@ -128,3 +128,6 @@
 102374,13,2026-11-22,CA Osasuna,1,1,Málaga CF,0,0,STATUS_FULL_TIME,True,401882801,https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261122
 102372,13,2026-11-22,Getafe CF,0,0,Atlético de Madrid,3,3,STATUS_FULL_TIME,True,401882803,https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261122
 102373,13,2026-11-23,Levante UD,1,1,Elche CF,1,1,STATUS_FULL_TIME,True,401882802,https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261123
+102384,14,2026-11-27,Levante UD,1,1,R. Racing Club,3,3,STATUS_FULL_TIME,True,401882791,https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261127
+102379,14,2026-11-28,Real Betis,0,0,Rayo Vallecano,1,1,STATUS_FULL_TIME,True,401882796,https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261128
+102385,14,2026-11-28,Málaga CF,3,3,Athletic Club,4,4,STATUS_FULL_TIME,True,401882790,https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261128

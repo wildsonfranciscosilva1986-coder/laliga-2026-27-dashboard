@@ -61,13 +61,13 @@
     {
       "position": 4,
       "team": "Real Betis",
-      "played": 13,
+      "played": 14,
       "won": 8,
       "drawn": 3,
-      "lost": 2,
+      "lost": 3,
       "goals_for": 21,
-      "goals_against": 16,
-      "goal_difference": "+5",
+      "goals_against": 17,
+      "goal_difference": "+4",
       "points": 27,
       "competition_zone": "Champions League"
     },
@@ -86,6 +86,32 @@
     },
     {
       "position": 6,
+      "team": "R. Racing Club",
+      "played": 14,
+      "won": 6,
+      "drawn": 2,
+      "lost": 6,
+      "goals_for": 23,
+      "goals_against": 33,
+      "goal_difference": "-10",
+      "points": 20,
+      "competition_zone": "Europa League"
+    },
+    {
+      "position": 7,
+      "team": "Athletic Club",
+      "played": 13,
+      "won": 5,
+      "drawn": 4,
+      "lost": 4,
+      "goals_for": 19,
+      "goals_against": 15,
+      "goal_difference": "+4",
+      "points": 19,
+      "competition_zone": "Conference League"
+    },
+    {
+      "position": 8,
       "team": "Sevilla FC",
       "played": 13,
       "won": 5,
@@ -95,32 +121,6 @@
       "goals_against": 20,
       "goal_difference": "-2",
       "points": 19,
-      "competition_zone": "Europa League"
-    },
-    {
-      "position": 7,
-      "team": "R. Racing Club",
-      "played": 13,
-      "won": 5,
-      "drawn": 2,
-      "lost": 6,
-      "goals_for": 20,
-      "goals_against": 32,
-      "goal_difference": "-12",
-      "points": 17,
-      "competition_zone": "Conference League"
-    },
-    {
-      "position": 8,
-      "team": "Athletic Club",
-      "played": 12,
-      "won": 4,
-      "drawn": 4,
-      "lost": 4,
-      "goals_for": 15,
-      "goals_against": 12,
-      "goal_difference": "+3",
-      "points": 16,
       "competition_zone": ""
     },
     {
@@ -177,6 +177,19 @@
     },
     {
       "position": 13,
+      "team": "Rayo Vallecano",
+      "played": 13,
+      "won": 4,
+      "drawn": 3,
+      "lost": 6,
+      "goals_for": 16,
+      "goals_against": 22,
+      "goal_difference": "-6",
+      "points": 15,
+      "competition_zone": ""
+    },
+    {
+      "position": 14,
       "team": "CA Osasuna",
       "played": 13,
       "won": 4,
@@ -189,7 +202,7 @@
       "competition_zone": ""
     },
     {
-      "position": 14,
+      "position": 15,
       "team": "Celta",
       "played": 13,
       "won": 2,
@@ -202,27 +215,14 @@
       "competition_zone": ""
     },
     {
-      "position": 15,
+      "position": 16,
       "team": "Levante UD",
-      "played": 13,
+      "played": 14,
       "won": 2,
       "drawn": 6,
-      "lost": 5,
-      "goals_for": 17,
-      "goals_against": 22,
-      "goal_difference": "-5",
-      "points": 12,
-      "competition_zone": ""
-    },
-    {
-      "position": 16,
-      "team": "Rayo Vallecano",
-      "played": 12,
-      "won": 3,
-      "drawn": 3,
       "lost": 6,
-      "goals_for": 15,
-      "goals_against": 22,
+      "goals_for": 18,
+      "goals_against": 25,
       "goal_difference": "-7",
       "points": 12,
       "competition_zone": ""
@@ -269,13 +269,13 @@
     {
       "position": 20,
       "team": "Málaga CF",
-      "played": 13,
+      "played": 14,
       "won": 0,
       "drawn": 5,
-      "lost": 8,
-      "goals_for": 9,
-      "goals_against": 24,
-      "goal_difference": "-15",
+      "lost": 9,
+      "goals_for": 12,
+      "goals_against": 28,
+      "goal_difference": "-16",
       "points": 5,
       "competition_zone": "Descenso"
     }
