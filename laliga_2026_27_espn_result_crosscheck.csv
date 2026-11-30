@@ -131,3 +131,10 @@
 102384,14,2026-11-27,Levante UD,1,1,R. Racing Club,3,3,STATUS_FULL_TIME,True,401882791,https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261127
 102379,14,2026-11-28,Real Betis,0,0,Rayo Vallecano,1,1,STATUS_FULL_TIME,True,401882796,https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261128
 102385,14,2026-11-28,Málaga CF,3,3,Athletic Club,4,4,STATUS_FULL_TIME,True,401882790,https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261128
+102382,14,2026-11-28,Elche CF,2,2,Atlético de Madrid,3,3,STATUS_FULL_TIME,True,401882793,https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261128
+102386,14,2026-11-28,Real Madrid,1,1,Deportivo Alavés,2,2,STATUS_FULL_TIME,True,401882789,https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261128
+102388,14,2026-11-29,Valencia CF,1,1,CA Osasuna,1,1,STATUS_FULL_TIME,True,401882787,https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261129
+102381,14,2026-11-29,RC Deportivo,1,1,FC Barcelona,5,5,STATUS_FULL_TIME,True,401882794,https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261129
+102380,14,2026-11-29,Celta,1,1,Villarreal CF,2,2,STATUS_FULL_TIME,True,401882795,https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261129
+102387,14,2026-11-29,Real Sociedad,2,2,Sevilla FC,4,4,STATUS_FULL_TIME,True,401882788,https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261129
+102383,14,2026-11-30,RCD Espanyol de Barcelona,0,0,Getafe CF,0,0,STATUS_FULL_TIME,True,401882792,https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261130
