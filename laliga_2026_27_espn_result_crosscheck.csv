@@ -78,6 +78,7 @@
 102320,8,2026-10-11,Real Betis,5,5,CA Osasuna,2,2,STATUS_FULL_TIME,True,401882855,https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261011
 102325,8,2026-10-11,R. Racing Club,2,2,Valencia CF,2,2,STATUS_FULL_TIME,True,401882850,https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261011
 102323,8,2026-10-12,Levante UD,3,3,Sevilla FC,3,3,STATUS_FULL_TIME,True,401882852,https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261012
+102326,8,2026-12-09,Rayo Vallecano,0,0,Athletic Club,5,5,STATUS_FULL_TIME,True,401882849,https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261209
 102331,9,2026-10-16,RC Deportivo,1,1,Levante UD,1,1,STATUS_FULL_TIME,True,401882844,https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261016
 102332,9,2026-10-17,RCD Espanyol de Barcelona,0,0,Atlético de Madrid,1,1,STATUS_FULL_TIME,True,401882843,https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261017
 102338,9,2026-10-17,Villarreal CF,0,0,Elche CF,0,0,STATUS_FULL_TIME,True,401882837,https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261017
