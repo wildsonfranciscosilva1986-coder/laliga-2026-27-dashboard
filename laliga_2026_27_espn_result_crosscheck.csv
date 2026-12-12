@@ -149,5 +149,6 @@
 102393,15,2026-12-06,Getafe CF,0,0,Valencia CF,3,3,STATUS_FULL_TIME,True,401882782,https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261206
 102391,15,2026-12-06,Atlético de Madrid,5,5,Real Betis,6,6,STATUS_FULL_TIME,True,401882784,https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261206
 102397,15,2026-12-07,Sevilla FC,6,6,Málaga CF,1,1,STATUS_FULL_TIME,True,401882778,https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261207
+102402,16,2026-12-11,Elche CF,0,0,Sevilla FC,0,0,STATUS_FULL_TIME,True,401882773,https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261211
 102477,23,2026-12-02,Real Sociedad,0,0,Real Madrid,4,4,STATUS_FULL_TIME,True,401882698,https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261202
 102475,23,2026-12-02,FC Barcelona,2,2,Atlético de Madrid,1,1,STATUS_FULL_TIME,True,401882700,https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261202
