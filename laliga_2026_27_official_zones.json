@@ -177,6 +177,19 @@
     },
     {
       "position": 13,
+      "team": "RCD Espanyol de Barcelona",
+      "played": 16,
+      "won": 4,
+      "drawn": 6,
+      "lost": 6,
+      "goals_for": 17,
+      "goals_against": 17,
+      "goal_difference": "0",
+      "points": 18,
+      "competition_zone": ""
+    },
+    {
+      "position": 14,
       "team": "Rayo Vallecano",
       "played": 16,
       "won": 5,
@@ -186,19 +199,6 @@
       "goals_against": 30,
       "goal_difference": "-12",
       "points": 18,
-      "competition_zone": ""
-    },
-    {
-      "position": 14,
-      "team": "RCD Espanyol de Barcelona",
-      "played": 15,
-      "won": 4,
-      "drawn": 5,
-      "lost": 6,
-      "goals_for": 16,
-      "goals_against": 16,
-      "goal_difference": "0",
-      "points": 17,
       "competition_zone": ""
     },
     {
@@ -217,14 +217,14 @@
     {
       "position": 16,
       "team": "Celta",
-      "played": 15,
+      "played": 16,
       "won": 2,
-      "drawn": 7,
+      "drawn": 8,
       "lost": 6,
-      "goals_for": 13,
-      "goals_against": 18,
+      "goals_for": 14,
+      "goals_against": 19,
       "goal_difference": "-5",
-      "points": 13,
+      "points": 14,
       "competition_zone": ""
     },
     {
