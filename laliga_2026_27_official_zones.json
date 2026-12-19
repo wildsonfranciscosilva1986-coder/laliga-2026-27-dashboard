@@ -74,14 +74,14 @@
     {
       "position": 5,
       "team": "Sevilla FC",
-      "played": 16,
-      "won": 7,
+      "played": 17,
+      "won": 8,
       "drawn": 5,
       "lost": 4,
-      "goals_for": 28,
+      "goals_for": 32,
       "goals_against": 23,
-      "goal_difference": "+5",
-      "points": 26,
+      "goal_difference": "+9",
+      "points": 29,
       "competition_zone": "Champions League"
     },
     {
@@ -139,13 +139,13 @@
     {
       "position": 10,
       "team": "R. Racing Club",
-      "played": 16,
+      "played": 17,
       "won": 6,
       "drawn": 3,
-      "lost": 7,
+      "lost": 8,
       "goals_for": 25,
-      "goals_against": 36,
-      "goal_difference": "-11",
+      "goals_against": 40,
+      "goal_difference": "-15",
       "points": 21,
       "competition_zone": ""
     },
