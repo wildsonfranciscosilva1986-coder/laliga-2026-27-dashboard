@@ -160,5 +160,9 @@
 102406,16,2026-12-13,Real Madrid,5,5,CA Osasuna,0,0,STATUS_FULL_TIME,True,401882769,https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261213
 102403,16,2026-12-14,RCD Espanyol de Barcelona,1,1,Celta,1,1,STATUS_FULL_TIME,True,401882772,https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261214
 102417,17,2026-12-19,Sevilla FC,4,4,R. Racing Club,0,0,STATUS_FULL_TIME,True,401882758,https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261219
+102418,17,2026-12-19,Valencia CF,0,0,RCD Espanyol de Barcelona,2,2,STATUS_FULL_TIME,True,401882757,https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261219
+102415,17,2026-12-19,CA Osasuna,1,1,Villarreal CF,3,3,STATUS_FULL_TIME,True,401882760,https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261219
+102413,17,2026-12-19,FC Barcelona,3,3,Real Sociedad,0,0,STATUS_FULL_TIME,True,401882762,https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261219
+102416,17,2026-12-20,Rayo Vallecano,3,3,Málaga CF,2,2,STATUS_FULL_TIME,True,401882759,https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261220
 102477,23,2026-12-02,Real Sociedad,0,0,Real Madrid,4,4,STATUS_FULL_TIME,True,401882698,https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261202
 102475,23,2026-12-02,FC Barcelona,2,2,Atlético de Madrid,1,1,STATUS_FULL_TIME,True,401882700,https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261202
