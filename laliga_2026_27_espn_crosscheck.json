@@ -1,8 +1,8 @@
 {
   "source": "ESPN independent soccer scoreboard API",
   "endpoint": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard",
-  "official_final_scores": 167,
-  "exact_STATUS_FULL_TIME_matches": 167,
+  "official_final_scores": 171,
+  "exact_STATUS_FULL_TIME_matches": 171,
   "missing": [],
   "mismatches": [],
   "queried_scoreboard_urls": 98,
