@@ -61,13 +61,13 @@
     {
       "position": 4,
       "team": "Real Betis",
-      "played": 16,
+      "played": 17,
       "won": 9,
       "drawn": 4,
-      "lost": 3,
-      "goals_for": 28,
-      "goals_against": 23,
-      "goal_difference": "+5",
+      "lost": 4,
+      "goals_for": 29,
+      "goals_against": 25,
+      "goal_difference": "+4",
       "points": 31,
       "competition_zone": "Champions League"
     },
@@ -86,6 +86,19 @@
     },
     {
       "position": 6,
+      "team": "Athletic Club",
+      "played": 17,
+      "won": 7,
+      "drawn": 6,
+      "lost": 4,
+      "goals_for": 28,
+      "goals_against": 18,
+      "goal_difference": "+10",
+      "points": 27,
+      "competition_zone": "Europa League"
+    },
+    {
+      "position": 7,
       "team": "Villarreal CF",
       "played": 17,
       "won": 8,
@@ -95,10 +108,10 @@
       "goals_against": 21,
       "goal_difference": "+8",
       "points": 27,
-      "competition_zone": "Europa League"
+      "competition_zone": "Conference League"
     },
     {
-      "position": 7,
+      "position": 8,
       "team": "Real Sociedad",
       "played": 18,
       "won": 8,
@@ -108,19 +121,6 @@
       "goals_against": 37,
       "goal_difference": "-9",
       "points": 25,
-      "competition_zone": "Conference League"
-    },
-    {
-      "position": 8,
-      "team": "Athletic Club",
-      "played": 16,
-      "won": 6,
-      "drawn": 6,
-      "lost": 4,
-      "goals_for": 26,
-      "goals_against": 17,
-      "goal_difference": "+9",
-      "points": 24,
       "competition_zone": ""
     },
     {
